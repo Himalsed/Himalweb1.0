@@ -164,6 +164,18 @@ PROJECTS = [
         "stack": "Python • Flask • HTML • CSS • JavaScript",
         "link": "https://huecraft-ten.vercel.app/",
     },
+    {
+    "id": 5,
+    "title": "QRGuard",
+    "status": "Featured",
+    "featured": True,
+    "description": (
+        "An AI-powered QR code security analyzer that decodes QR codes and uses "
+        "Google Gemini AI to explain their content and identify potential security risks."
+    ),
+    "stack": "React • FastAPI • Python • OpenCV • Google Gemini AI",
+    "link": "https://github.com/Himalsed/qrguard",
+},
 ]
 
 
